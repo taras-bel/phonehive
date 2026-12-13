@@ -1,0 +1,14 @@
+# Build artifacts
+/target/
+*.exe
+*.pdb
+
+# Local verification harness and artifacts (not published)
+verify.ps1
+tftp_mock.py
+test_lib.ps1
+update_registry.ps1
+out.csv
+sep.xml
+out.json
+README_ACE.md

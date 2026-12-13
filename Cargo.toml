@@ -1,0 +1,12 @@
+[package]
+name = "phonehive"
+version = "1.11.0"
+edition = "2021"
+description = "VoIP Corporate Directory enumeration. Authorized testing only."
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+anyhow = "1"
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.11", default-features = false, features = ["rustls-tls"] }
+axum = "0.7"
